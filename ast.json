@@ -1,0 +1,980 @@
+{
+    "nodes": [
+        {
+            "initializer": {
+                "Kind": 1,
+                "Val": "8",
+                "type": "Final"
+            },
+            "name": "x",
+            "type": "Declaration",
+            "varType": "int"
+        },
+        {
+            "initializer": {
+                "Kind": 2,
+                "Val": "2.2",
+                "type": "Final"
+            },
+            "name": "y",
+            "type": "Declaration",
+            "varType": "float"
+        },
+        {
+            "initializer": {
+                "Kind": 3,
+                "Val": "true",
+                "type": "Final"
+            },
+            "name": "z",
+            "type": "Declaration",
+            "varType": "bool"
+        },
+        {
+            "initializer": [
+                {
+                    "Kind": 1,
+                    "Val": "2",
+                    "type": "Final"
+                },
+                {
+                    "Kind": 1,
+                    "Val": "2",
+                    "type": "Final"
+                }
+            ],
+            "name": "a",
+            "type": "Declaration",
+            "varType": "array"
+        },
+        {
+            "initializer": null,
+            "name": "b",
+            "type": "Declaration",
+            "varType": "int"
+        },
+        {
+            "AK": 1,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right3": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 3,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right3": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 2,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right3": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 4,
+            "Left": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right3": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 0,
+            "Left": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right": {
+                "Kind": 1,
+                "Val": "2",
+                "type": "Final"
+            },
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "AK": 5,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right3": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 0,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": {
+                "Kind": 1,
+                "Val": "20",
+                "type": "Final"
+            },
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "AK": 6,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 7,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 0,
+            "Left": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right": {
+                "Kind": 1,
+                "Val": "2",
+                "type": "Final"
+            },
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "AK": 8,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 9,
+            "Left": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "b",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "initializer": {
+                "Kind": 3,
+                "Val": "false",
+                "type": "Final"
+            },
+            "name": "s",
+            "type": "Declaration",
+            "varType": "bool"
+        },
+        {
+            "initializer": null,
+            "name": "d",
+            "type": "Declaration",
+            "varType": "bool"
+        },
+        {
+            "AK": 11,
+            "Left": {
+                "Kind": 0,
+                "Val": "d",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "s",
+                "type": "Final"
+            },
+            "Right3": {
+                "Kind": 0,
+                "Val": "z",
+                "type": "Final"
+            },
+            "type": "Assignment"
+        },
+        {
+            "AK": 10,
+            "Left": {
+                "Kind": 0,
+                "Val": "d",
+                "type": "Final"
+            },
+            "Right": null,
+            "Right2": {
+                "Kind": 0,
+                "Val": "s",
+                "type": "Final"
+            },
+            "Right3": {
+                "Kind": 0,
+                "Val": "z",
+                "type": "Final"
+            },
+            "type": "Assignment"
+        },
+        {
+            "Condition": {
+                "Left": {
+                    "Kind": 0,
+                    "Val": "x",
+                    "type": "Final"
+                },
+                "Operator": 2,
+                "Right": {
+                    "Kind": 1,
+                    "Val": "3",
+                    "type": "Final"
+                },
+                "type": "Comparison"
+            },
+            "Else": {
+                "statements": [
+                    {
+                        "AK": 6,
+                        "Left": {
+                            "Kind": 0,
+                            "Val": "x",
+                            "type": "Final"
+                        },
+                        "Right": null,
+                        "Right2": null,
+                        "Right3": null,
+                        "type": "Assignment"
+                    },
+                    {
+                        "Value": {
+                            "Kind": 0,
+                            "Val": "x",
+                            "type": "Final"
+                        },
+                        "type": "PrintStmt"
+                    }
+                ],
+                "type": "STMs"
+            },
+            "ElseIfs": [],
+            "IfBody": {
+                "statements": [
+                    {
+                        "Value": {
+                            "Kind": 0,
+                            "Val": "x",
+                            "type": "Final"
+                        },
+                        "type": "PrintStmt"
+                    }
+                ],
+                "type": "STMs"
+            },
+            "type": "IfStmt"
+        },
+        {
+            "Condition": {
+                "Left": {
+                    "Kind": 0,
+                    "Val": "s",
+                    "type": "Final"
+                },
+                "Operator": 6,
+                "type": "Comparison"
+            },
+            "Else": {
+                "statements": [
+                    {
+                        "AK": 6,
+                        "Left": {
+                            "Kind": 0,
+                            "Val": "b",
+                            "type": "Final"
+                        },
+                        "Right": null,
+                        "Right2": null,
+                        "Right3": null,
+                        "type": "Assignment"
+                    },
+                    {
+                        "AK": 6,
+                        "Left": {
+                            "Kind": 0,
+                            "Val": "b",
+                            "type": "Final"
+                        },
+                        "Right": null,
+                        "Right2": null,
+                        "Right3": null,
+                        "type": "Assignment"
+                    },
+                    {
+                        "Value": {
+                            "Kind": 0,
+                            "Val": "b",
+                            "type": "Final"
+                        },
+                        "type": "PrintStmt"
+                    }
+                ],
+                "type": "STMs"
+            },
+            "ElseIfs": [
+                {
+                    "Body": {
+                        "statements": [
+                            {
+                                "AK": 6,
+                                "Left": {
+                                    "Kind": 0,
+                                    "Val": "b",
+                                    "type": "Final"
+                                },
+                                "Right": null,
+                                "Right2": null,
+                                "Right3": null,
+                                "type": "Assignment"
+                            },
+                            {
+                                "Value": {
+                                    "Kind": 0,
+                                    "Val": "b",
+                                    "type": "Final"
+                                },
+                                "type": "PrintStmt"
+                            }
+                        ],
+                        "type": "STMs"
+                    },
+                    "Condition": {
+                        "Left": {
+                            "Kind": 0,
+                            "Val": "d",
+                            "type": "Final"
+                        },
+                        "Operator": 6,
+                        "type": "Comparison"
+                    },
+                    "type": "ElseIfStmt"
+                }
+            ],
+            "IfBody": {
+                "statements": [
+                    {
+                        "Value": {
+                            "Kind": 0,
+                            "Val": "b",
+                            "type": "Final"
+                        },
+                        "type": "PrintStmt"
+                    }
+                ],
+                "type": "STMs"
+            },
+            "type": "IfStmt"
+        },
+        {
+            "AK": 0,
+            "Left": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right": {
+                "Kind": 1,
+                "Val": "0",
+                "type": "Final"
+            },
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "Body": {
+                "statements": [
+                    {
+                        "AK": 6,
+                        "Left": {
+                            "Kind": 0,
+                            "Val": "x",
+                            "type": "Final"
+                        },
+                        "Right": null,
+                        "Right2": null,
+                        "Right3": null,
+                        "type": "Assignment"
+                    }
+                ],
+                "type": "STMs"
+            },
+            "Condition": {
+                "Left": {
+                    "Kind": 0,
+                    "Val": "i",
+                    "type": "Final"
+                },
+                "Operator": 3,
+                "Right": {
+                    "Kind": 1,
+                    "Val": "9",
+                    "type": "Final"
+                },
+                "type": "Comparison"
+            },
+            "Init": {
+                "initializer": {
+                    "Kind": 1,
+                    "Val": "0",
+                    "type": "Final"
+                },
+                "name": "i",
+                "type": "Declaration",
+                "varType": "int"
+            },
+            "Update": {
+                "AK": 6,
+                "Left": {
+                    "Kind": 0,
+                    "Val": "i",
+                    "type": "Final"
+                },
+                "Right": null,
+                "Right2": null,
+                "Right3": null,
+                "type": "Assignment"
+            },
+            "type": "ForStmt"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "Array": "a",
+            "Body": {
+                "statements": [
+                    {
+                        "Value": {
+                            "Kind": 0,
+                            "Val": "num",
+                            "type": "Final"
+                        },
+                        "type": "PrintStmt"
+                    }
+                ],
+                "type": "STMs"
+            },
+            "Iterator": "num",
+            "type": "ForeachStmt"
+        },
+        {
+            "AK": 0,
+            "Left": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right": {
+                "Kind": 1,
+                "Val": "2",
+                "type": "Final"
+            },
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "initializer": {
+                "Value": {
+                    "Kind": 0,
+                    "Val": "x",
+                    "type": "Final"
+                },
+                "type": "To Float"
+            },
+            "name": "math_func_to_float",
+            "type": "Declaration",
+            "varType": "float"
+        },
+        {
+            "initializer": {
+                "Value": {
+                    "Kind": 0,
+                    "Val": "math_func_to_float",
+                    "type": "Final"
+                },
+                "type": "To Int"
+            },
+            "name": "math_func_to_int",
+            "type": "Declaration",
+            "varType": "int"
+        },
+        {
+            "initializer": {
+                "Value": {
+                    "Kind": 0,
+                    "Val": "math_func_to_int",
+                    "type": "Final"
+                },
+                "type": "To Bool"
+            },
+            "name": "math_func_to_bool",
+            "type": "Declaration",
+            "varType": "bool"
+        },
+        {
+            "initializer": {
+                "Array": {
+                    "Kind": 0,
+                    "Val": "a",
+                    "type": "Final"
+                },
+                "type": "Length"
+            },
+            "name": "l",
+            "type": "Declaration",
+            "varType": "int"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "l",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "initializer": {
+                "Array": {
+                    "Kind": 0,
+                    "Val": "a",
+                    "type": "Final"
+                },
+                "Condition": {
+                    "Left": {
+                        "Left": {
+                            "Kind": 0,
+                            "Val": "q",
+                            "type": "Final"
+                        },
+                        "Operator": 4,
+                        "Right": {
+                            "Kind": 1,
+                            "Val": "2",
+                            "type": "Final"
+                        },
+                        "type": "BinaryOp"
+                    },
+                    "Operator": 0,
+                    "Right": {
+                        "Kind": 1,
+                        "Val": "0",
+                        "type": "Final"
+                    },
+                    "type": "Comparison"
+                },
+                "GeneratorExpr": {
+                    "Left": {
+                        "Kind": 0,
+                        "Val": "q",
+                        "type": "Final"
+                    },
+                    "Operator": 2,
+                    "Right": {
+                        "Kind": 1,
+                        "Val": "2",
+                        "type": "Final"
+                    },
+                    "type": "BinaryOp"
+                },
+                "LoopVar": {
+                    "Kind": 0,
+                    "Val": "q",
+                    "type": "Final"
+                },
+                "type": "Range Comprehension"
+            },
+            "name": "evens",
+            "type": "Declaration",
+            "varType": "array"
+        },
+        {
+            "initializer": {
+                "Array": {
+                    "Kind": 0,
+                    "Val": "evens",
+                    "type": "Final"
+                },
+                "type": "Max"
+            },
+            "name": "max_element",
+            "type": "Declaration",
+            "varType": "int"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "max_element",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "initializer": {
+                "Array": {
+                    "Kind": 0,
+                    "Val": "evens",
+                    "type": "Final"
+                },
+                "Position": {
+                    "Kind": 1,
+                    "Val": "0",
+                    "type": "Final"
+                },
+                "type": "Index"
+            },
+            "name": "index_func",
+            "type": "Declaration",
+            "varType": "int"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "index_func",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "initializer": {
+                "Array": {
+                    "Kind": 0,
+                    "Val": "evens",
+                    "type": "Final"
+                },
+                "Condition": {
+                    "Left": {
+                        "Kind": 0,
+                        "Val": "x",
+                        "type": "Final"
+                    },
+                    "Operator": 2,
+                    "Right": {
+                        "Kind": 1,
+                        "Val": "2000",
+                        "type": "Final"
+                    },
+                    "type": "Comparison"
+                },
+                "type": "Find"
+            },
+            "name": "find_func",
+            "type": "Declaration",
+            "varType": "int"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "find_func",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "AK": 0,
+            "Left": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "Right": {
+                "Kind": 1,
+                "Val": "2",
+                "type": "Final"
+            },
+            "Right2": null,
+            "Right3": null,
+            "type": "Assignment"
+        },
+        {
+            "Cases": [
+                {
+                    "Body": {
+                        "Value": {
+                            "Kind": 0,
+                            "Val": "x",
+                            "type": "Final"
+                        },
+                        "type": "PrintStmt"
+                    },
+                    "Value": true,
+                    "type": "CaseStmt"
+                },
+                {
+                    "Body": {
+                        "AK": 6,
+                        "Left": {
+                            "Kind": 0,
+                            "Val": "x",
+                            "type": "Final"
+                        },
+                        "Right": null,
+                        "Right2": null,
+                        "Right3": null,
+                        "type": "Assignment"
+                    },
+                    "Value": true,
+                    "type": "CaseStmt"
+                }
+            ],
+            "Condition": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "MatchStmt"
+        },
+        {
+            "Value": {
+                "Kind": 0,
+                "Val": "x",
+                "type": "Final"
+            },
+            "type": "PrintStmt"
+        },
+        {
+            "Body": {
+                "statements": [
+                    {
+                        "AK": 6,
+                        "Left": {
+                            "ArrayName": "a",
+                            "IndexExpr": {
+                                "Kind": 0,
+                                "Val": "i",
+                                "type": "Final"
+                            },
+                            "type": "Array Iteration"
+                        },
+                        "Right": null,
+                        "Right2": null,
+                        "Right3": null,
+                        "type": "Assignment"
+                    }
+                ],
+                "type": "STMs"
+            },
+            "Condition": {
+                "Left": {
+                    "Kind": 0,
+                    "Val": "i",
+                    "type": "Final"
+                },
+                "Operator": 3,
+                "Right": {
+                    "Kind": 1,
+                    "Val": "2",
+                    "type": "Final"
+                },
+                "type": "Comparison"
+            },
+            "Init": {
+                "initializer": {
+                    "Kind": 1,
+                    "Val": "0",
+                    "type": "Final"
+                },
+                "name": "i",
+                "type": "Declaration",
+                "varType": "int"
+            },
+            "Update": {
+                "AK": 6,
+                "Left": {
+                    "Kind": 0,
+                    "Val": "i",
+                    "type": "Final"
+                },
+                "Right": null,
+                "Right2": null,
+                "Right3": null,
+                "type": "Assignment"
+            },
+            "type": "ForStmt"
+        }
+    ],
+    "type": "Program"
+}

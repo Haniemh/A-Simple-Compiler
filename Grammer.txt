@@ -1,0 +1,109 @@
+program -> (varDecl | STMs)*
+
+letter -> a | . . . | z | A | . . . | Z
+nonzero -> 1 | . . . | 9
+digit -> 0 | nonzero
+number -> IntNum | FloatNum
+IntNum -> digit | nonzero digit*
+FloatNum -> IntNum"."digit digit*
+Boolean -> "true" | "false"
+assignOp -> −= | /= | *= | += | %= | ^= | =
+relop -> "<=" | "<" | ">" | ">=" | "==" | "!="
+
+expr -> term ((+| - ) term)*
+term -> factor ((* | / | %) factor)*
+factor -> final | final (^ final)*
+final -> ( expr ) | (++ | -- | ε)IdentifierC | IdentifierC (++ | -- | ε) | number | Boolean | MathFunc | ArrayFunc
+
+logicalExpr : comparison (("&&" | "||") comparison)*
+comparison : expr relop expr | expr
+
+Identifier -> letter IdentifierTail
+IdentifierTail -> ε | letter IdentifierTail | digit IdentifierTail | '_' IdentifierTail
+
+arrayIteration -> Identifier "[" expr "]"
+IdentifierC -> Identifier | arrayIteration
+
+STMs : (ifStmt | forStmt | foreachStmt | matchStmt | Comment | Print | assignStmt";")*
+
+varDecl ->
+        "var" IdentifierC Type ";"
+      | "var" IdentifierC Type "=" expr ";"
+      | "array" IdentifierC ";"
+      | "array" IdentifierC "= [" ArrayBlock "];"
+
+ArrayBlock -> IntArray | FloatArray | BoolArray
+IntArray -> IntNum | IntNum "," IntArray
+FloatArray -> FloatNum | FloatNum "," FloatArray
+BoolArray -> Boolean | Boolean "," BoolArray
+
+Type -> "int" | "float" | "bool"
+
+assignStmt ->
+       	IdentifierC assignOp expr
+      | ADD_Assign
+      | SUB_Assign
+      | MUL_Assign
+      | DIV_Assign
+      | MOD_Assign
+      | INC_Assign
+      | DEC_Assign
+      | PLE_Assign
+      | MIE_Assign
+      | AND_Assign
+      | OR_Assign
+
+//x=y+Z
+ADD_Assign -> "ADD" IdentifierC IdentifierC IdentifierC
+//x=y-z
+SUB_Assign -> "SUB" IdentifierC IdentifierC IdentifierC
+//x=y*z
+MUL_Assign -> "MUL" IdentifierC IdentifierC IdentifierC
+//x=y/z
+DIV_Assign -> "DIV" IdentifierC IdentifierC IdentifierC
+//x=y%z
+MOD_Assign -> "MOD" IdentifierC IdentifierC IdentifierC
+//x++
+INC_Assign -> "INC" IdentifierC
+//x--
+DEC_Assign -> "DEC" IdentifierC
+//x=x+y
+PLE_Assign -> "PLE" IdentifierC IdentifierC
+//x=x-y
+MIE_Assign -> "MIE" IdentifierC IdentifierC
+//x=y&z
+AND_Assign -> "AND" IdentifierC IdentifierC IdentifierC
+//x=y|z
+OR_Assign -> "OR" IdentifierC IdentifierC IdentifierC
+
+
+Math_Func -> ToInt | ToFloat | ToBool | ABS
+ToInt -> "to_int" "(" expr ");"
+ToFloat -> "to_float" "(" expr ");"
+ToBool -> "to_bool" "(" expr ");"
+ABS -> "abs" "(" expr ");"
+
+Array_Func -> Length | RangeComprehensions | Max | Index | Find
+Length -> "length" "(" IdentifierC ");"
+RangeComprehensions -> "[" expr "for" IdentifierC "in" IdentifierC "if" logicalExpr "];"
+Max -> "max" "(" IdentifierC ");"
+Index -> "index" "(" IdentifierC "," expr ");"
+Find -> "find" "(" IdentifierC "," logicalExpr ");"
+
+ifStmt -> "if(" logicalExpr "){" STMs "}" elseifStmt* (elseStmt | ε)
+elseifStmt -> "else if(" logicalExpr "){" STMs "}"
+elseStmt -> "else {" STMs "}"
+
+forStmt -> "for(" Initial ";" logicalExpr ";" assignStmt "){" STMs "}"
+Initial  -> (Type IdentifierC "=" expr) | (IdentifierC "=" expr) | ("array" IdentifierC "= [" ArrayBlock "]") | (IdentifierC "= [" ArrayBlock "]")
+foreachStmt -> "foreach(" IdentifierC "in" IdentifierC "){" STMs "}"
+
+Print -> "print(" logicalExpr ");"
+
+Comment -> "/*" ( ANYCHAR_EXCEPT("*/") )* "*/"
+
+matchStmt -> "match" logicalExpr "{" caseList "}"
+caseList -> caseStmt | caseStmt "," caseList
+caseStmt -> caseValue ":" caseBody
+caseValue -> number | Boolean | IdentifierC
+caseBody -> ifStmt | Comment | Print | assignStmt

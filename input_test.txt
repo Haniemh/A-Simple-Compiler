@@ -1,0 +1,80 @@
+var x int = 8;
+var y float  =2.2;
+var z bool = true;
+array a = [2,2];
+var b int ;
+ADD b x x ;
+print(b) ;
+MUL b b x ;
+print(b) ;
+SUB b b x ; 
+print(b) ; 
+DIV x x x ;
+print(x) ;
+x = 2 ; 
+MOD b x x ;
+print(b) ;
+b = 20 ; 
+INC b ;
+print(b) ;
+DEC b ; 
+print(b) ;
+x = 2 ; 
+PLE b x ;
+print(b) ;
+MIE b x ; 
+print(b) ;
+var s bool = false;
+var d bool ;
+OR d s z ;
+AND d s z ;
+if (x > 3 ) {
+    print(x) ;
+}
+else {
+    INC x ;
+    print(x);
+}
+if (s) {
+print(b) ;
+}
+else if (d ){
+INC b ;
+print(b) ; 
+}
+else {
+INC b ;
+INC b ;
+print(b);
+}
+x = 0 ; 
+for (int i = 0 ; i < 9 ; i++){
+INC x;
+}
+print(x);
+foreach( num in a ) {
+print(num);
+}
+/*comment_for_  var a int =2 ; */
+x  = 2 ; 
+var math_func_to_float float = to_float(x) ; 
+var math_func_to_int int = to_int(math_func_to_float) ; 
+var math_func_to_bool bool = to_bool(math_func_to_int) ;
+var l int = length(a) ; 
+print(l);
+array evens = [q * 2 for q in a if q % 2 == 0 ] ; 
+var max_element int = max(evens); 
+print(max_element); 
+var index_func int = index(evens , 0) ;
+print(index_func);	
+var find_func int = find(evens , x > 2000) ;
+print(find_func);
+x = 2 ; 
+match x {
+  2 -> print(x),
+  _ -> INC x
+}
+print(x) ;
+for (int i =0  ; i < 2 ; i++ ){
+  INC a[i] ; 
+}
